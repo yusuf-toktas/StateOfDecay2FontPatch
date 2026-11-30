@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SignPath artifact configuration "exe": signs the tool inside the GitHub artifact zip that
+     .github/workflows/release.yml uploads. Product name, version and publisher must match. -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <zip-file>
+    <pe-file path="sod2-font-patch.exe" product-name="SoD2 Font Patch" product-version="${version}" company-name="Yusuf Toktaş" original-filename="sod2-font-patch.exe">
+      <authenticode-sign /> <!-- SHA-256 by default -->
+    </pe-file>
+  </zip-file>
+</artifact-configuration>
