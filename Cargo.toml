@@ -1,0 +1,26 @@
+[package]
+name = "sod2-font-patch"
+version = "1.0.0"
+edition = "2021"
+description = "Adds Turkish and all of Latin Extended-A to State of Decay 2's fonts, built from your own game files"
+authors = ["yusuf-toktas"]
+license = "Apache-2.0"
+repository = "https://github.com/yusuf-toktas/StateOfDecay2FontPatch"
+
+[dependencies]
+serde_json = "1"
+lz4_flex = { version = "0.14", default-features = false, features = ["std", "safe-decode"] }
+flate2 = "1"
+sha1_smol = "1"
+skrifa = "0.50"
+write-fonts = "0.56"
+kurbo = "0.13"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
