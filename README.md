@@ -6,6 +6,18 @@ State of Decay 2's fonts have no Turkish ğ ş ı İ and lack most other accente
 
 Covered languages include Turkish, Polish, Czech, Slovak, Romanian, Hungarian, Croatian, Slovenian, Latvian, Lithuanian, Esperanto, Maltese and Welsh.
 
+<p align="center">
+  <b>Join Our Official Community</b>
+  <br>
+  <i>Built by Survivors, for Survivors.</i>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/64E36QMmmN">
+    <img src="https://img.shields.io/badge/Discord-Survivor%20Forge-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Survivor Forge on Discord">
+  </a>
+</p>
+
 ## Why a tool instead of a ready-made pak
 
 The game's fonts (Helvetica Neue, Chunkfive) are commercial, so a patched copy can't be shared. The tool builds the patch on your computer from your own game files and installs it as `Saved/Paks/zzz-SoD2-Font-Patch_P.pak`. Nothing else in the game is changed.
